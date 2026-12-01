@@ -54,6 +54,9 @@ BuildOption:	-DKDE_INSTALL_USE_QT_SYS_PATHS:BOOL=ON
 Requires:	plasma-workspace
 Requires:	plasma-nano
 Requires:	qml(org.kde.plasma.core)
+# qmldeps misses these C++ registrations in aarch64 ELFs. znver1 finds them.
+Provides:	qml(org.kde.bigscreen.webappskcm)
+Provides:	qml(org.kde.private.biglauncher)
 
 %description
 A 10-foot user interface for TVs and set-top boxes, built on Plasma.
